@@ -1,0 +1,2 @@
+deviceName: "app_test0"
+udid: "${UDID:}"

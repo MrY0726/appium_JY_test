@@ -1,0 +1,4 @@
+platformName: "Android"
+automationName: "UiAutomator2"
+noReset: true
+newCommandTimeout: 6000

@@ -1,0 +1,23 @@
+appium_server_url: "${APPIUM_SERVER_URL:http://127.0.0.1:4723}"
+
+platformName: "Android"
+automationName: "UiAutomator2"
+
+deviceName: "app_test0"
+udid: "${UDID:}"
+
+# 二选一：
+# 1) 直接测试 apk：填写本地 apk 路径
+app: "${APP:}"
+
+# 2) 测试已安装应用：填写包名与启动 Activity
+appPackage: "com.lemon.lv"
+appActivity: "com.vega.main.MainActivity"
+
+login:
+  douyin:
+    username: "12344605336"
+    password: "aq123456"
+
+noReset: true
+newCommandTimeout: 6000

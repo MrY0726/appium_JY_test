@@ -1,0 +1,7 @@
+# 二选一：
+# 1) 直接测试 apk：填写本地 apk 路径
+app: "${APP:}"
+
+# 2) 测试已安装应用：填写包名与启动 Activity
+appPackage: "com.lemon.lv"
+appActivity: "com.vega.main.MainActivity"
